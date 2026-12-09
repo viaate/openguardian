@@ -45,7 +45,8 @@ const feedKey = readFeedKey();
 const feedKeyValid = /^[A-Za-z0-9_-]{8,200}$/.test(feedKey.key);
 
 const KEEP_DIRS = ["data", "content", "popup", "banner", "icons"];
-const KEEP_FILES = ["manifest.json", "background.js", "README.md", "SECURITY.md", "SETUP.md"];
+// LICENSE ships too: the MIT licence asks that its notice go with every copy.
+const KEEP_FILES = ["manifest.json", "background.js", "README.md", "SECURITY.md", "SETUP.md", "LICENSE"];
 const KEEP_TESTS = [
   "test-pages/selftest-node.js",
   "test-pages/check-refs.js",
