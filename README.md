@@ -350,3 +350,7 @@ controls everything inside itself, including the warning Guardian draws there.
   the list, never your page), and "Report to Google" opens Google's form only
   when you choose it, after showing you the address it will share
 - Stats (counts and a short log) are stored locally in chrome.storage.local
+
+## License
+
+MIT. See [LICENSE](LICENSE).

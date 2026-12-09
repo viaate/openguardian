@@ -1,6 +1,6 @@
 # What is in this package
 
-Guardian 1.2.0, 39 files.
+Guardian 1.2.0, 40 files.
 
 Unzip it, then load the folder through chrome://extensions with Developer
 mode turned on and "Load unpacked". Nothing needs building.
